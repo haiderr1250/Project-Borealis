@@ -1,0 +1,13 @@
+{
+  "name": "project-borealis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first developer checks, monitoring, and team triage",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

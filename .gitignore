@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.borealis/
+node_modules/
+runtime/
+*.log

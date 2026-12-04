@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141a">
+  <meta name="description" content="Project Borealis is a local workspace for code reviews, tests, uptime and team triage.">
+  <title>Project Borealis</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview">
+        <img src="/mark.svg" alt="" width="36" height="36">
+        <span><strong>Project Borealis</strong><small>Developer workspace</small></span>
+      </a>
+      <nav id="navigation" aria-label="Workspace"></nav>
+      <div class="sidebar-foot">
+        <div class="plan-summary"><span class="online-dot"></span><div><strong>Local workspace</strong><small>Open-source core</small></div></div>
+      </div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-divider">/</span><strong id="breadcrumb">Overview</strong></div>
+        <div class="topbar-right">
+          <span id="connection" class="connection"><i class="online-dot"></i><span>Connecting</span></span>
+          <button type="button" id="refresh" class="icon-button" aria-label="Refresh workspace" title="Refresh workspace"></button>
+        </div>
+      </header>
+      <main id="view" tabindex="-1" aria-label="Workspace content">
+        <p class="muted">Loading your workspace…</p>
+      </main>
+      <footer class="footer"><span>Project Borealis</span><span>v0.1.0 · MIT licensed</span></footer>
+    </div>
+  </div>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  <noscript>This local dashboard needs JavaScript to run its checks and display results.</noscript>
+</body>
+</html>
